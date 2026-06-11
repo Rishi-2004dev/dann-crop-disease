@@ -1,0 +1,19 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.onnx
+.env
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.git/
+*.zip
+Dataset for Crop Pest and Disease Detection/
+PlantVillage/
+ccmt/
+README.md
