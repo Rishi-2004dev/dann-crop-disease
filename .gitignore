@@ -30,9 +30,12 @@ Dataset for Crop Pest and Disease Detection.zip
 Dataset for Crop Pest and Disease Detection/
 
 #images
-*.png
 *.jpeg
+*.png
 *.jpg
+
+!dann_frontend/public/assets/*.png
+!dann_frontend/public/assets/*.jpg
 
 #text files
 ye notes m likhna hai
